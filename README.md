@@ -1,10 +1,56 @@
+<p align="right"><i>Do not boil the ocean. Trace the watersheds.</i></p>
+
 # Concept Topology / 概念拓扑
 
 > 一种不简化、只拆结构的解释方法论。
 
+---
+
+## 洞穴与光：灵魂的两种目眩
+
+<p align="center">
+  <img src="assets/海面与雕塑.jpg" width="85%" alt="Sea and Sculpture" />
+</p>
+
+> 任何有常识的人都会记得，眼睛的困惑有两种，也来自两种起因，不是因为走出光明，就是因为走进光明所致，不论是人体的眼睛或心灵的眼睛，都是如此。记得这件事的人，当他们看到别人迷茫、虚弱的眼神，他们不会任意嘲笑，而会先询问这个人的灵魂是否刚从更明亮的生命走出来，因为不适应黑暗而无法看清周遭；或是他刚从黑暗走入光明，因为过多的光芒而目眩。他会认为其中一个人的情况与心境是快乐的，并对另一个人产生怜悯。或是，他可能想嘲笑从幽冥走进光明的灵魂，但这总比嘲笑从光明返回黑暗洞穴的人更有理由。
+
+### 古希腊语原文（《理想国》518a–518b）
+
+```greek
+ἀλλ᾽ εἰ νοῦν γε ἔχοι τις, ἦν δ᾽ ἐγώ, μεμνῇτ᾽ ἂν ὅτι διτταὶ καὶ ἀπὸ διττῶν
+γίγνονται ἐπιταράξεις ὄμμασιν, κατὰ τὸ μεταβαίνειν ἐκ φωτὸς εἰς σκότος ἢ ἐκ
+σκότους εἰς φῶς· τοῦτο δὲ καὶ περὶ τὴν τῆς ψυχῆς ὄψιν οὐχ ἧττον ἀληθές
+ἐστιν ἢ περὶ τὴν τοῦ σώματος. ὃς δ᾽ ἂν τοῦτο μνησθῇ, ὅταν ἴδῃ ψυχὴν τινὰ
+ταραττομένην καὶ οὐκ ἐξευρισκοῦσαν τὰ πράγματα, οὐχὶ εὐθὺς ἐγέλασεν ἄν,
+ἀλλὰ ἐρωτήσειεν πρῶτον, πότερον ἐκ τοῦ φαινοτέρου βίου ἐληλυθυῖα εἰς τὸ
+σκότος ἥκει, καὶ διὰ τὸ μὴ συνηθῆσθαι τῷ σκότει οὐ δύναται βλέπειν, ἢ ἐκ
+τοῦ σκότους εἰς τὸ φῶς ἀναβᾶσα, καὶ διὰ τὸ πλῆθος τοῦ φωτὸς γέγονε.
+καὶ τὸν μὲν εὐδαίμονα ἐν τῷ παρόντι ἂν ἡγέσηται, τὸν δὲ ἐλέοιτο· ἢ εἰ
+δέοι γε ἐγέλασεν, μᾶλλον ἂν δικαίως ἐγέλασεν τὸν ἐκ τῶν κατωτάτων εἰς τὸ
+φῶς ἀναβάντα ἤπερ τὸν ἐκ τῶν ἄνω φώτων εἰς τὸν κατάβασιν τῆς σπηλαίου.
+```
+
+> *"But if a man were intelligent, he would remember that there are two distinct disturbances of the eyes arising from two causes, either from coming out of the light or from going into the light, which is true of the mind's eye, quite as much as of the bodily eye; and he who remembers this when he sees any one whose vision is perplexed and weak, will not be too ready to laugh; he will first ask whether that soul of man has come out of the brighter life, and is unable to see because unaccustomed to the dark, or having turned from darkness to the day is dazzled by excess of light. And he will count the one happy in his condition and state of being, and he will pity the other; or, if he have a mind to laugh at the soul which comes from below into the light, there will be more reason in this than in the laugh which greets him who returns from above out of the light into the den."*
+>
+> ——柏拉图《理想国》第七卷，Benjamin Jowett 译
+
 费曼技巧的包袱是"用简单话讲复杂事"。但有的知识一简化就失真——Rust 所有权不是"借书"，内存序不是"寄信"。
 
-这个 skill 的三层核心：**诊断 → 分类驱动 → 唯物批判守卫**。
+**概念拓扑的三层核心，正是对"灵魂目眩"的诊断与回应：不嘲笑困惑，先问光从哪来。**
+
+---
+
+## 献给阿尔吉侬的花束
+
+<p align="center">
+  <img src="assets/献给阿尔吉侬的花束.jpg" width="70%" alt="Flowers for Algernon" />
+</p>
+
+> *他会认为其中一个人的情况与心境是快乐的，并对另一个人产生怜悯。*
+
+丹尼尔·凯斯笔下的查理·高登，正是那个从黑暗走入光明、又被光的强度灼伤的灵魂。他的智力跃迁，是洞穴寓言的现代悲剧版本——**当形式规则突然撤去所有比喻，裸暴露在阳光下，灵魂来不及适应**。
+
+概念拓扑不为这样的学习者提供"更简单"的黑暗。而是架设层次，让光逐级进入：先拆维度，再分型施策，最后用批判守卫确保喻体不曾篡位。
 
 ---
 
