@@ -1,6 +1,6 @@
 ---
-name: feynman-learning
-description: Use when the user asks to explain technical concepts, compare technologies, or understand architecture decisions. This skill does not blindly apply Feynman technique. Instead, it classifies the knowledge type first, selects the appropriate pedagogical strategy, and when the concept spans multiple dimensions or layers, generates interactive HTML components to disentangle and present the structure visually.
+name: concept-topology
+description: Use when the user asks to explain technical concepts, compare technologies, understand architecture decisions, or prepare for technical interviews. This skill does not simplify — it disentangles. It diagnoses confusion through dimension splitting, selects pedagogical strategy based on knowledge type (mechanism, architecture, tool, language, comparison, interview), and applies critical guards to prevent metaphor from replacing structure. Generates interactive HTML components when visual exploration aids understanding.
 ---
 
 # Feynman Learning Skill
